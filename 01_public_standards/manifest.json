@@ -1,0 +1,114 @@
+[
+  {
+    "filename": "commonmark-0.31.2-spec.json",
+    "source": "commonmark/commonmark-spec (0.31.2)",
+    "category": "Standard Conformance",
+    "url": "https://spec.commonmark.org/0.31.2/spec.json",
+    "bytes": 140487
+  },
+  {
+    "filename": "cmark-gfm-spec.txt",
+    "source": "github/cmark-gfm",
+    "category": "GFM Standard Conformance",
+    "url": "https://raw.githubusercontent.com/github/cmark-gfm/master/test/spec.txt",
+    "bytes": 216680
+  },
+  {
+    "filename": "cmark-gfm-extensions.txt",
+    "source": "github/cmark-gfm",
+    "category": "GFM Extensions",
+    "url": "https://raw.githubusercontent.com/github/cmark-gfm/master/test/extensions.txt",
+    "bytes": 21274
+  },
+  {
+    "filename": "cmark-gfm-regression.txt",
+    "source": "github/cmark-gfm",
+    "category": "GFM Regressions",
+    "url": "https://raw.githubusercontent.com/github/cmark-gfm/master/test/regression.txt",
+    "bytes": 10806
+  },
+  {
+    "filename": "cmark-gfm-pathological_tests.py",
+    "source": "github/cmark-gfm",
+    "category": "Pathological / DoS Tests",
+    "url": "https://raw.githubusercontent.com/github/cmark-gfm/master/test/pathological_tests.py",
+    "bytes": 5778
+  },
+  {
+    "filename": "markdown-it-tables.txt",
+    "source": "markdown-it/markdown-it",
+    "category": "Parser Edge Cases (Tables)",
+    "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/test/fixtures/markdown-it/tables.txt",
+    "bytes": 9533
+  },
+  {
+    "filename": "markdown-it-strikethrough.txt",
+    "source": "markdown-it/markdown-it",
+    "category": "Parser Edge Cases (Strikethrough)",
+    "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/test/fixtures/markdown-it/strikethrough.txt",
+    "bytes": 1556
+  },
+  {
+    "filename": "markdown-it-commonmark_extras.txt",
+    "source": "markdown-it/markdown-it",
+    "category": "Parser Edge Cases (CommonMark Extras)",
+    "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/test/fixtures/markdown-it/commonmark_extras.txt",
+    "bytes": 11859
+  },
+  {
+    "filename": "markdown-it-smartquotes.txt",
+    "source": "markdown-it/markdown-it",
+    "category": "Typography / Smartquotes",
+    "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/test/fixtures/markdown-it/smartquotes.txt",
+    "bytes": 2635
+  },
+  {
+    "filename": "markdown-it-linkify.txt",
+    "source": "markdown-it/markdown-it",
+    "category": "Parser Edge Cases (Autolinks)",
+    "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/test/fixtures/markdown-it/linkify.txt",
+    "bytes": 3213
+  },
+  {
+    "filename": "markdown-it-normalize.txt",
+    "source": "markdown-it/markdown-it",
+    "category": "Parser Edge Cases (Normalization)",
+    "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/test/fixtures/markdown-it/normalize.txt",
+    "bytes": 2030
+  },
+  {
+    "filename": "cjk-friendly-specification.md",
+    "source": "tats-u/markdown-cjk-friendly",
+    "category": "CJK Emphasis Standard",
+    "url": "https://raw.githubusercontent.com/tats-u/markdown-cjk-friendly/main/specification.md",
+    "bytes": 10857
+  },
+  {
+    "filename": "cjk-friendly-implementers-tips.md",
+    "source": "tats-u/markdown-cjk-friendly",
+    "category": "CJK Emphasis Matrix",
+    "url": "https://raw.githubusercontent.com/tats-u/markdown-cjk-friendly/main/implementers-tips.md",
+    "bytes": 8324
+  },
+  {
+    "filename": "mxstbr-TEST.md",
+    "source": "mxstbr/markdown-test-file",
+    "category": "Community Kitchen Sink",
+    "url": "https://raw.githubusercontent.com/mxstbr/markdown-test-file/master/TEST.md",
+    "bytes": 9647
+  },
+  {
+    "filename": "adamschwartz-github-markdown-kitchen-sink.md",
+    "source": "adamschwartz/github-markdown-kitchen-sink",
+    "category": "GitHub Kitchen Sink",
+    "url": "https://raw.githubusercontent.com/adamschwartz/github-markdown-kitchen-sink/master/README.md",
+    "bytes": 6142
+  },
+  {
+    "filename": "cujanovic-Markdown-XSS-Payloads.txt",
+    "source": "cujanovic/Markdown-XSS-Payloads",
+    "category": "XSS Security Vectors",
+    "url": "https://raw.githubusercontent.com/cujanovic/Markdown-XSS-Payloads/master/Markdown-XSS-Payloads.txt",
+    "bytes": 4400
+  }
+]
